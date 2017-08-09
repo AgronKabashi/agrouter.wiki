@@ -1,4 +1,4 @@
-Create a router by calling `createRouter` and passing in a [route configuration]([[Configure Routes]]).
+Create a router by calling `createRouter` and passing in a [route configuration](https://github.com/AgronKabashi/agrouter/wiki/Configure-Routes).
 
 ```js
 import createRouter from "agrouter";
