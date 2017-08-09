@@ -26,7 +26,7 @@ export default {
 // for group nodes
 export default {
   "/": {
-    // Note: action method is optional for group nodes
+    // Note that there is no action method here. It is optional for group nodes
     routes: {
       "leaf": () => "Leaf node"
       "group": {
