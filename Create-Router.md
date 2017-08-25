@@ -9,5 +9,6 @@ const router = createRouter(routes);
 
 Navigate to uri
 ```js
-router.navigate("/articles/5");
+router.navigate("/articles/5")
+  .then(results => ...);
 ```
