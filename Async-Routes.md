@@ -16,7 +16,7 @@ const routes = {
 const router = createRouter(routes, ...);
 
 // Navigating to "/articles" would result in waiting 1 second then
-// dynamically load the articles module before finally outputting "Done"
+// dynamically loading the articles module before finally outputting "Done"
 router.navigate("/articles").then(results => {
   ...
 });
