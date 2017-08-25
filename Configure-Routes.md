@@ -44,7 +44,8 @@ export default {
 export default {
   "/": {
     routes: {
-      // This will capture routes of the form /{number}
+      // The argument list will be an Array containing the entire match
+      // result and any parentheses-captured matched results
       "/\\d+/": ([id]) => `Got id ${id}`
     }
   }
