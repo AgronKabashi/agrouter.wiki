@@ -1,0 +1,23 @@
+There are times when you want to wait for the results of an asynchronous operations before returning anything from an action. 
+By returning a promise you are telling agrouter to wait until it has resolved before proceeding with traversing the route tree.
+
+```js
+const routes = {
+  "/": {
+    action: () => new Promise(resolve => {
+      setTimeout(() => resolve("Resolved after 1s", 1000));
+    }),
+    routes: {
+      "articles": () => import("./modules/articles.js").then(() => "Done")
+    }
+  }
+};
+
+const router = createRouter(routes, ...);
+
+// Navigating to "/articles" would result in waiting 1 second then
+// dynamically load the articles module before finally outputting "Done"
+router.navigate("/articles").then(results => {
+  ...
+});
+```
