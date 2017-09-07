@@ -46,7 +46,9 @@ export default {
     routes: {
       // The argument list will be an Array containing the entire match
       // result and any parentheses-captured matched results
-      "/\\d+/": ([id]) => `Got id ${id}`
+      [/\d+/]: ([id]) => `Got id ${id}`,
+      // It's possible to use regex flags such as global
+      [/(\w+)=([^&]*)/g]: (groups) => `Extracting query strings: ${groups}`
     }
   }
 }
