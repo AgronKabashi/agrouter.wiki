@@ -11,4 +11,4 @@ export default {
 }
 ```
 
-The first argument to a regex action method will always be a regex match result. [See here for more info about match.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec)
+The first argument to a regex action method will always be a regex match result. [See here for more info about match.](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/match)
