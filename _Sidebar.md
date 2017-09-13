@@ -3,3 +3,4 @@
 ### [[Configuring Routes]]  
   * [[Regex Routes]]  
   * [[Async Routes]]  
+  * [[Catch Rest Routes]]
