@@ -1,4 +1,4 @@
-In certain cases, like with search queries, you might want to handle the uri segments yourself. For these moments you can use a catch rest route for all sub routes.
+In certain cases, like with search queries, you might want to handle the uri segments yourself. For those moments you can use a catch rest route for all sub routes.
 
 ```js
 export default {
