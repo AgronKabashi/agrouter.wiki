@@ -1,4 +1,4 @@
-There are times when you want to wait for the results of an asynchronous operations before returning anything from an action. 
+There are times when you want to wait for the result of an asynchronous operation to complete before returning anything from an action. 
 By returning a promise you are telling agrouter to wait until it has resolved before proceeding with traversing the route tree.
 
 ```js
