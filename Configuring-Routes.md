@@ -9,10 +9,10 @@ export default {
 
 ### Group node action
 ```js
+import { ROUTE_ACTION } from "agrouter";
 export default {
   "/": {
-    action: () => {/* Do something */},
-    routes: { /* Child routes */ }
+    [ROUTE_ACTION]: () => {/* Do something for / route */}
   }
 };
 ```
@@ -21,14 +21,13 @@ export default {
 All actions to a specific route will be executed. This gives you a more granular control of what to do for each part of an url if needed.
 
 ```js
-// Navigating to /about will execute both
-// the root and the about action
+// Navigating to /user will execute both
+// the root and the user action
 export default {
   "/": {
-    action: () => "Root",
-    routes: {
-      "about": () => "About"
-    }
+    [ROUTE_ACTION]: () => {/* Do something for / route */},
+    "user": () => {/* Do something for /user route */},
+    "settings": () => {/* Do something for /settings route */}
   }
 };
 ```
