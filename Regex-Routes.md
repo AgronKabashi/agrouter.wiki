@@ -3,10 +3,8 @@ It's possible to cover dynamic routes by using regular expressions as keys. You 
 ```js
 export default {
   "/": {
-    routes: {
-      "/(\\d+)/": ([wholeInput, id]) => `Extracted ${id} from ${wholeInput}`,
-      [/(\w+)=([^&]*)/g]: (groups) => `Extracting query strings: ${groups}`
-    }
+    "/(\\d+)/": ([wholeInput, id]) => `Extracted ${id} from ${wholeInput}`,
+    [/(\w+)=([^&]*)/g]: (groups) => `Extracting query strings: ${groups}`
   }
 }
 ```
