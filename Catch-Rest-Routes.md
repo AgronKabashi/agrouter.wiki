@@ -3,13 +3,9 @@ In certain cases, like with search queries, you might want to handle the uri seg
 ```js
 export default {
   "/": {
-    routes: {
-      "search": {
-        routes: {
-          "*": searchParameters => {
-            // Do something with these search parameters
-          }
-        }
+    "search": {
+      "*": searchParameters => {
+        // Do something with these search parameters
       }
     }
   }
