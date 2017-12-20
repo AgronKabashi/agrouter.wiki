@@ -4,7 +4,11 @@ Create a router by calling `createRouter` and passing in a [route configuration]
 import createRouter from "agrouter";
 import routes from "./routes";
 
-const router = createRouter(routes);
+const options = {
+  history: .../* Your history api */
+}
+
+const router = createRouter(routes, options);
 ```
 
 Navigate to uri
