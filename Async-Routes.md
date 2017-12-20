@@ -2,14 +2,14 @@ There are times when you want to wait for the result of an asynchronous operatio
 By returning a promise you are telling agrouter to wait until it has resolved before proceeding with traversing the route tree.
 
 ```js
+import { ROUTE_ACTION } from "agrouter";
+
 const routes = {
   "/": {
-    action: () => new Promise(resolve => {
+    [ROUTE_ACTION]: () => new Promise(resolve => {
       setTimeout(() => resolve("Resolved after 1s", 1000));
     }),
-    routes: {
-      "articles": () => import("./modules/articles.js").then(() => "Done")
-    }
+    "articles": () => import("./modules/articles.js").then(() => "Done")
   }
 };
 
