@@ -1,4 +1,4 @@
-It's possible to cover dynamic routes by using regular expressions as keys. You can also define them as strings but then you need to make sure that they're escaped properly and your IDE won't be able to validate them properly.
+It's possible to cover dynamic routes by using regular expressions as keys. You can also define them as strings but then you need to make sure that they're escaped properly or your IDE won't be able to validate them properly.
 
 ```js
 export default {
